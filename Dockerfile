@@ -1,4 +1,9 @@
+
 FROM ghcr.io/anomalyco/opencode:latest
+
+RUN mkdir -p /etc/opencode
+
+COPY opencode.json /etc/opencode/opencode.json
 
 EXPOSE 4096
 
